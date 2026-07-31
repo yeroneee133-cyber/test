@@ -1,0 +1,42 @@
+<html>
+
+<head>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="card">
+
+<h1>
+Products
+</h1>
+
+
+{% for p in products %}
+
+<p>
+ID: {{p[0]}}
+<br>
+
+{{p[1]}}
+<br>
+
+Price: ${{p[2]}}
+
+</p>
+
+
+{% endfor %}
+
+
+</div>
+
+
+</body>
+
+</html>
